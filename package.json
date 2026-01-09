@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "start": "concurrently \"npm:frontend\" \"npm:backend\"",
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && mvnw.cmd spring-boot:run"
+  }
+}
